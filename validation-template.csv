@@ -1,0 +1,4 @@
+﻿test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,1,1,PASS,"Case T08 (reset=0,enable=1,input_a=1,input_b=1) produced expected_output=1 in outputs/simulation_log.txt"
+T02,Missing or empty input,x,x,PASS,"Unconnected/missing input_a=1'bz propagated unknown x without silent replacement in outputs/simulation_log.txt"
+T03,Constraint violation,0,0,PASS,"Simultaneous reset=1 with enable=1,input_a=1,input_b=1 forced expected_output=0 in outputs/simulation_log.txt"
